@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tripora - Submissions</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-route"></i>
+Tripora
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact-info.html">Contact</a></li>
+<li><a href="submissions.html">Submissions</a></li>
+</ul>
+
+</nav>
+
+<section class="features" style="padding-top:160px;">
+<h2>Contact Form Submissions</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search by Name..."
+style="width:100%;padding:15px;margin:25px 0;border-radius:12px;border:none;">
+
+<button
+id="clearAll"
+class="primary-btn"
+style="margin-bottom:30px;">
+Clear All Submissions
+</button>
+
+<div id="submissionList"></div>
+
+</section>
+
+<footer>
+<p>© 2025 Tripora. All Rights Reserved.</p>
+</footer>
+
+<script src="submissions.js"></script>
+<div id="deleteModal" class="modal">
+
+<div class="modal-content">
+
+<h2>⚠️ Delete Confirmation</h2>
+
+<p>Are you sure you want to delete all submissions?</p>
+
+<div class="modal-buttons">
+
+<button id="cancelBtn" class="secondary-btn">
+Cancel
+</button>
+
+<button id="confirmBtn" class="primary-btn">
+Delete
+</button>
+
+</div>
+
+</div>
+
+</div>
+</body>
+</html>
