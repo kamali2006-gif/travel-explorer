@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tripora Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-route"></i>
+Tripora
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact-info.html">Contact</a></li>
+
+<li><a href="submissions.html">Submissions</a></li>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+
+</ul>
+
+</nav>
+
+<section class="dashboard">
+
+<h1>📋 Task Manager Dashboard</h1>
+
+<p class="dashboard-text">
+Manage your daily tasks efficiently.
+</p>
+
+<div class="task-input">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter a new task...">
+
+<button id="addTask">
+<i class="fa-solid fa-plus"></i>
+Add Task
+</button>
+
+</div>
+
+<div class="task-controls">
+
+<input
+type="text"
+id="searchTask"
+placeholder="Search Task...">
+
+<select id="filterTask">
+
+<option value="all">All Tasks</option>
+
+<option value="completed">Completed</option>
+
+<option value="pending">Pending</option>
+
+</select>
+
+</div>
+
+<div class="task-stats">
+
+<div class="stat-box">
+
+<h2 id="totalTasks">0</h2>
+
+<p>Total</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2 id="completedTasks">0</h2>
+
+<p>Completed</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2 id="pendingTasks">0</h2>
+
+<p>Pending</p>
+
+</div>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
